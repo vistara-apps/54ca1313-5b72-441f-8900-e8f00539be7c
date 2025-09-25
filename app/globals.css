@@ -1,0 +1,152 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  /* YieldHarbor Finance Theme - Professional Wall Street meets Crypto */
+  --color-bg: #0a0e1a;
+  --color-fg: #f8fafc;
+  --color-accent: #ffd700;
+  --color-primary: #1e40af;
+  --color-secondary: #64748b;
+  --color-surface: #1e293b;
+  --color-border: #334155;
+  --color-muted: #64748b;
+  
+  /* CELO Theme */
+  --celo-bg: #000000;
+  --celo-fg: #ffffff;
+  --celo-accent: #fbcc5c;
+  --celo-primary: #35d07f;
+  --celo-secondary: #64748b;
+  --celo-surface: #1a1a1a;
+  --celo-border: #333333;
+  --celo-muted: #666666;
+  
+  /* SOLANA Theme */
+  --solana-bg: #1a0d2e;
+  --solana-fg: #ffffff;
+  --solana-accent: #dc1fff;
+  --solana-primary: #9945ff;
+  --solana-secondary: #64748b;
+  --solana-surface: #2d1b4e;
+  --solana-border: #4c2a85;
+  --solana-muted: #8b5cf6;
+  
+  /* BASE Theme */
+  --base-bg: #0f172a;
+  --base-fg: #f1f5f9;
+  --base-accent: #0052ff;
+  --base-primary: #0052ff;
+  --base-secondary: #64748b;
+  --base-surface: #1e293b;
+  --base-border: #334155;
+  --base-muted: #64748b;
+  
+  /* COINBASE Theme */
+  --coinbase-bg: #0c1426;
+  --coinbase-fg: #f1f5f9;
+  --coinbase-accent: #0052ff;
+  --coinbase-primary: #0052ff;
+  --coinbase-secondary: #64748b;
+  --coinbase-surface: #1a2332;
+  --coinbase-border: #2d3748;
+  --coinbase-muted: #64748b;
+}
+
+[data-theme="celo"] {
+  --color-bg: var(--celo-bg);
+  --color-fg: var(--celo-fg);
+  --color-accent: var(--celo-accent);
+  --color-primary: var(--celo-primary);
+  --color-secondary: var(--celo-secondary);
+  --color-surface: var(--celo-surface);
+  --color-border: var(--celo-border);
+  --color-muted: var(--celo-muted);
+}
+
+[data-theme="solana"] {
+  --color-bg: var(--solana-bg);
+  --color-fg: var(--solana-fg);
+  --color-accent: var(--solana-accent);
+  --color-primary: var(--solana-primary);
+  --color-secondary: var(--solana-secondary);
+  --color-surface: var(--solana-surface);
+  --color-border: var(--solana-border);
+  --color-muted: var(--solana-muted);
+}
+
+[data-theme="base"] {
+  --color-bg: var(--base-bg);
+  --color-fg: var(--base-fg);
+  --color-accent: var(--base-accent);
+  --color-primary: var(--base-primary);
+  --color-secondary: var(--base-secondary);
+  --color-surface: var(--base-surface);
+  --color-border: var(--base-border);
+  --color-muted: var(--base-muted);
+}
+
+[data-theme="coinbase"] {
+  --color-bg: var(--coinbase-bg);
+  --color-fg: var(--coinbase-fg);
+  --color-accent: var(--coinbase-accent);
+  --color-primary: var(--coinbase-primary);
+  --color-secondary: var(--coinbase-secondary);
+  --color-surface: var(--coinbase-surface);
+  --color-border: var(--coinbase-border);
+  --color-muted: var(--coinbase-muted);
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  
+  body {
+    @apply bg-bg text-fg font-sans antialiased;
+    font-feature-settings: "rlig" 1, "calt" 1;
+  }
+  
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-surface border border-border backdrop-blur-sm;
+    background: rgba(30, 41, 59, 0.8);
+    border: 1px solid rgba(51, 65, 85, 0.3);
+  }
+  
+  .btn-primary {
+    @apply bg-accent text-bg px-6 py-3 rounded-lg font-semibold hover:bg-opacity-90 transition-all duration-200 shadow-lg hover:shadow-xl;
+  }
+  
+  .btn-secondary {
+    @apply bg-surface text-fg border border-border px-6 py-3 rounded-lg font-medium hover:bg-opacity-80 transition-all duration-200;
+  }
+  
+  .metric-card {
+    @apply glass-card p-6 rounded-xl hover:bg-opacity-15 transition-all duration-200;
+  }
+  
+  .input-field {
+    @apply bg-surface border border-border rounded-lg px-4 py-3 text-fg placeholder-muted focus:border-accent focus:outline-none transition-colors duration-200;
+  }
+  
+  .gradient-text {
+    @apply bg-gradient-to-r from-accent to-primary bg-clip-text text-transparent;
+  }
+}
+
+@layer utilities {
+  .animate-fade-in {
+    animation: fadeIn 0.2s ease-out;
+  }
+  
+  .animate-slide-up {
+    animation: slideUp 0.3s ease-out;
+  }
+}
