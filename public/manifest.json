@@ -1,0 +1,14 @@
+{
+  "name": "YieldHarbor",
+  "description": "YieldHarbor is a Base Mini App built with Zara.",
+  "image": "https://dummyimage.com/1200x628/0a0b0d/ffffff.png&text=OG",
+  "external_url": "https://54ca1313-5b72-441f-8900-e8f00539be7c.vercel.app",
+  "properties": {
+    "app": {
+      "name": "YieldHarbor",
+      "description": "YieldHarbor is a Base Mini App built with Zara.",
+      "url": "https://54ca1313-5b72-441f-8900-e8f00539be7c.vercel.app",
+      "icon": "https://0co.to/images/zara-2.png"
+    }
+  }
+}

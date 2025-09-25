@@ -1,0 +1,30 @@
+{
+  "accountAssociation": {
+    "header": "",
+    "payload": "",
+    "signature": ""
+  },
+  "frame": {
+    "version": "1",
+    "name": "YieldHarbor",
+    "subtitle": "Built with Zara",
+    "description": "YieldHarbor is a Base Mini App built with Zara.",
+    "iconUrl": "https://0co.to/images/zara-2.png",
+    "homeUrl": "https://54ca13135b72441f8900e8f00539be7c-spjy.vercel.app",
+    "splashImageUrl": "https://54ca13135b72441f8900e8f00539be7c-spjy.vercel.app/splash.png",
+    "splashBackgroundColor": "#000000",
+    "heroImageUrl": "https://54ca13135b72441f8900e8f00539be7c-spjy.vercel.app/image.png",
+    "tagline": "YieldHarbor",
+    "screenshotUrls": [
+      "https://54ca13135b72441f8900e8f00539be7c-spjy.vercel.app/screenshot.png",
+      "https://54ca13135b72441f8900e8f00539be7c-spjy.vercel.app/screenshot.png"
+    ],
+    "primaryCategory": "social",
+    "tags": [
+      "base",
+      "miniapp",
+      "onchainkit"
+    ],
+    "webhookUrl": "https://54ca13135b72441f8900e8f00539be7c-spjy.vercel.app/api/webhook"
+  }
+}
